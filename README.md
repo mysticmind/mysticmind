@@ -36,11 +36,11 @@ Questions about Marten? I'm around on the Critter Stack [Discord](https://discor
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [pgembed: any Postgres version, side by side, no Docker](https://mysticmind.dev/pgembed-any-postgres-version-side-by-side/)
 - [AgentSkills CLI 1.1: skills from NuGet, npm and git, how it compares with dotnet-package-skills, and what&#39;s next](https://mysticmind.dev/agentskills-cli-1-1-and-dotnet-package-skills/)
 - [ReverseMarkdown passes 7.5M downloads; 6.3.0 halves memory on real-world pages](https://mysticmind.dev/reversemarkdown-75m-downloads-630-halves-memory/)
 - [mise and Infisical for .NET: One file for tools, zero files for secrets](https://mysticmind.dev/mise-and-infisical-for-dotnet/)
 - [Search in Polecat, Part 1: Full text search on an index it owns](https://mysticmind.dev/polecat-search-part-1-full-text-search/)
-- [Search in Polecat, Part 2: Vector search on a computed VECTOR column](https://mysticmind.dev/polecat-search-part-2-vector-search/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [mysticmind.dev](https://mysticmind.dev) · [RSS](https://mysticmind.dev/rss.xml)
