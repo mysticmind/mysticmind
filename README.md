@@ -2,7 +2,19 @@
 
 ### Hi, I'm Babu Annamalai 👋
 
-Open-source maintainer and writer, based in Bengaluru, India. I'm a core member of the [JasperFx Critter Stack](https://jasperfx.net) ([Marten](https://martendb.io), Wolverine and friends), build .NET libraries and tools with millions of NuGet downloads, and write about .NET, PostgreSQL and AI tooling at **[mysticmind.dev](https://mysticmind.dev)**. Founder and partner at [Radarleaf Technologies](https://radarleaf.com) (consulting and bespoke software).
+Open-source maintainer and writer, based in Bengaluru, India. I'm a core member of the [JasperFx Critter Stack](https://jasperfx.net) ([Marten](https://martendb.io), Wolverine and friends), build .NET libraries and tools, and write about .NET, PostgreSQL and AI tooling at **[mysticmind.dev](https://mysticmind.dev)**. Founder and partner at [Radarleaf Technologies](https://radarleaf.com) (consulting and bespoke software).
+
+Packages I maintain or co-maintain have been downloaded **over 70 million times** on NuGet.
+
+**Now**
+
+- pgembed is out: any Postgres version, side by side, no Docker
+- ReverseMarkdown 6.3.1 bug-fix release is out
+- Tayra bug-fix release is out
+- Making episodes 5 and 6 of the CritterWatch in Practice videos
+- Shaping up the docs for [Sunbird](https://sunbird.org) projects
+
+**Next on the blog:** a ReverseMarkdown bug-fix release as it passes 8.5M downloads, and publishing the pgembed CLI to npm as well as NuGet.
 
 ### JasperFx Critter Stack (core team)
 
@@ -42,6 +54,10 @@ Questions about Marten? I'm around on the Critter Stack [Discord](https://discor
 
 ### Latest writing
 
+**Start here:** [Dynamic Consistency Boundary in Marten](https://mysticmind.dev/dcb-in-marten-part-1-the-aggregate-trap/) · [Practical RAG with Marten and pgvector](https://mysticmind.dev/practical-rag-with-marten-pgvector-and-ollama/) · [Postgres point-in-time recovery with pgBackRest](https://mysticmind.dev/postgresql-point-in-time-recovery-with-pgbackrest-and-s3-compatible-storage/)
+
+**Latest:**
+
 <!-- BLOG-POST-LIST:START -->
 - [pgembed: any Postgres version, side by side, no Docker](https://mysticmind.dev/pgembed-any-postgres-version-side-by-side/)
 - [AgentSkills CLI 1.1: skills from NuGet, npm and git, how it compares with dotnet-package-skills, and what&#39;s next](https://mysticmind.dev/agentskills-cli-1-1-and-dotnet-package-skills/)
@@ -63,6 +79,6 @@ More at [mysticmind.dev](https://mysticmind.dev) · [RSS](https://mysticmind.dev
 
 ### Sponsor
 
-If my work has helped you, you can sponsor it on GitHub:
+If my work has helped you, you can sponsor it on GitHub. Sponsorship pays for maintenance time on my solo projects (ReverseMarkdown, PostgresEmbed, pgembed, pgsqlparser and the rest): issues, releases and keeping up with new .NET and PostgreSQL versions.
 
-<a href="https://github.com/sponsors/mysticmind" target="_blank"><img height="36" style="border:0px;height:36px;" src="https://img.shields.io/static/v1?label=GitHub%20Sponsor&message=%E2%9D%A4&logo=GitHub" border="0" alt="GitHub Sponsor" /></a>
+<a href="https://github.com/sponsors/mysticmind"><img height="40" src="https://img.shields.io/badge/Sponsor_me_on_GitHub-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Sponsor me on GitHub"></a>
