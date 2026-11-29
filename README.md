@@ -1,4 +1,4 @@
-![cover image](cover.jpg "Cover image")
+![Lit clay diyas on a green, white and pink rangoli](cover.jpg)
 
 ### Hi, I'm Babu Annamalai 👋
 
@@ -8,30 +8,37 @@ Open-source maintainer and writer, based in Bengaluru, India. I'm a core member 
 
 Open-source .NET libraries for event-driven applications on PostgreSQL, SQL Server and SQLite. [jasperfx.net](https://jasperfx.net)
 
-| Project | What it does | |
-| --- | --- | --- |
-| [**Marten**](https://github.com/JasperFx/marten) | Document database and event store for PostgreSQL, built on JSONB | ![Marten downloads](https://img.shields.io/nuget/dt/Marten?label=downloads&color=0d9488) |
-| [**Wolverine**](https://github.com/JasperFx/wolverine) | Mediator, message bus and HTTP endpoint framework for .NET | ![Wolverine downloads](https://img.shields.io/nuget/dt/WolverineFx?label=downloads&color=0d9488) |
-| [**Polecat**](https://github.com/JasperFx/polecat) | Document database and event store for SQL Server, sharing Marten's API | ![Polecat downloads](https://img.shields.io/nuget/dt/Polecat?label=downloads&color=0d9488) |
-| [**Fisher**](https://github.com/JasperFx/fisher) | Document database and event store on SQLite, in your own process with no server | ![Fisher downloads](https://img.shields.io/nuget/dt/Fisher?label=downloads&color=0d9488) |
-| [**Weasel**](https://github.com/JasperFx/weasel) | Database migration and schema management for PostgreSQL, SQL Server and SQLite | ![Weasel downloads](https://img.shields.io/nuget/dt/Weasel.Core?label=downloads&color=0d9488) |
+<img src="icons/marten.png" alt="" width="20" height="20" align="absmiddle"> [**Marten**](https://github.com/JasperFx/marten) <img src="https://img.shields.io/nuget/dt/Marten?label=downloads&amp;color=0d9488" alt="Marten downloads" align="absmiddle"><br>Document database and event store for PostgreSQL, built on JSONB
+
+<img src="icons/wolverine.png" alt="" width="20" height="20" align="absmiddle"> [**Wolverine**](https://github.com/JasperFx/wolverine) <img src="https://img.shields.io/nuget/dt/WolverineFx?label=downloads&amp;color=0d9488" alt="Wolverine downloads" align="absmiddle"><br>Mediator, message bus and HTTP endpoint framework for .NET
+
+<img src="icons/polecat.png" alt="" width="20" height="20" align="absmiddle"> [**Polecat**](https://github.com/JasperFx/polecat) <img src="https://img.shields.io/nuget/dt/Polecat?label=downloads&amp;color=0d9488" alt="Polecat downloads" align="absmiddle"><br>Document database and event store for SQL Server, sharing Marten's API
+
+<img src="icons/fisher.png" alt="" width="20" height="20" align="absmiddle"> [**Fisher**](https://github.com/JasperFx/fisher) <img src="https://img.shields.io/nuget/dt/Fisher?label=downloads&amp;color=0d9488" alt="Fisher downloads" align="absmiddle"><br>Document database and event store on SQLite, in your own process with no server
+
+<img src="icons/weasel.png" alt="" width="20" height="20" align="absmiddle"> [**Weasel**](https://github.com/JasperFx/weasel) <img src="https://img.shields.io/nuget/dt/Weasel.Core?label=downloads&amp;color=0d9488" alt="Weasel downloads" align="absmiddle"><br>Database migration and schema management for PostgreSQL, SQL Server and SQLite
+
 
 Questions about Marten? I'm around on the Critter Stack [Discord](https://discord.gg/WMxrvegf8H).
 
 ### My projects
 
-| Project | What it does | |
-| --- | --- | --- |
-| [**ReverseMarkdown**](https://github.com/mysticmind/reversemarkdown-net) | HTML to Markdown converter for .NET, seven Markdown flavors | ![ReverseMarkdown downloads](https://img.shields.io/nuget/dt/ReverseMarkdown?label=downloads&color=0d9488) |
-| [**MysticMind.PostgresEmbed**](https://github.com/mysticmind/mysticmind-postgresembed) | Embedded PostgreSQL server, with extensions, for .NET apps and tests | ![PostgresEmbed downloads](https://img.shields.io/nuget/dt/MysticMind.PostgresEmbed?label=downloads&color=0d9488) |
-| [**pgembed**](https://github.com/mysticmind/pgembed-cli) | Run PostgreSQL locally without installing it: named instances of any version, SQL prompt, and an MCP server | ![pgembed downloads](https://img.shields.io/nuget/dt/pgembed?label=downloads&color=0d9488) |
-| [**pgsqlparser**](https://github.com/mysticmind/pgsqlparser-dotnet) | PostgreSQL SQL parser for .NET, built on the real PostgreSQL parser (libpg_query) | ![pgsqlparser downloads](https://img.shields.io/nuget/dt/pgsqlparser?label=downloads&color=0d9488) |
-| [**AgentSkills CLI**](https://github.com/mysticmind/agentskills-cli) | Install Agent Skills from NuGet, npm and git into Claude Code, Cursor, Codex and more | ![AgentSkills CLI downloads](https://img.shields.io/nuget/dt/agentskills-cli?label=downloads&color=0d9488) |
-| [**.NET Sort Refs**](https://github.com/mysticmind/dotnet-sort-refs) | .NET tool that sorts package references in your projects | ![dotnet-sort-refs downloads](https://img.shields.io/nuget/dt/dotnet-sort-refs?label=downloads&color=0d9488) |
+<img src="icons/reversemarkdown.png" alt="" width="20" height="20" align="absmiddle"> [**ReverseMarkdown**](https://github.com/mysticmind/reversemarkdown-net) <img src="https://img.shields.io/nuget/dt/ReverseMarkdown?label=downloads&amp;color=0d9488" alt="ReverseMarkdown downloads" align="absmiddle"><br>HTML to Markdown converter for .NET, seven Markdown flavors
+
+<img src="icons/postgresembed.png" alt="" width="20" height="20" align="absmiddle"> [**MysticMind.PostgresEmbed**](https://github.com/mysticmind/mysticmind-postgresembed) <img src="https://img.shields.io/nuget/dt/MysticMind.PostgresEmbed?label=downloads&amp;color=0d9488" alt="PostgresEmbed downloads" align="absmiddle"><br>Embedded PostgreSQL server, with extensions, for .NET apps and tests
+
+<img src="icons/pgembed.png" alt="" width="20" height="20" align="absmiddle"> [**pgembed**](https://github.com/mysticmind/pgembed-cli) <img src="https://img.shields.io/nuget/dt/pgembed?label=downloads&amp;color=0d9488" alt="pgembed downloads" align="absmiddle"><br>Run PostgreSQL locally without installing it: named instances of any version, SQL prompt, and an MCP server
+
+<img src="icons/pgsqlparser.png" alt="" width="20" height="20" align="absmiddle"> [**pgsqlparser**](https://github.com/mysticmind/pgsqlparser-dotnet) <img src="https://img.shields.io/nuget/dt/pgsqlparser?label=downloads&amp;color=0d9488" alt="pgsqlparser downloads" align="absmiddle"><br>PostgreSQL SQL parser for .NET, built on the real PostgreSQL parser (libpg_query)
+
+<img src="icons/agentskills-cli.png" alt="" width="20" height="20" align="absmiddle"> [**AgentSkills CLI**](https://github.com/mysticmind/agentskills-cli) <img src="https://img.shields.io/nuget/dt/agentskills-cli?label=downloads&amp;color=0d9488" alt="AgentSkills CLI downloads" align="absmiddle"><br>Install Agent Skills from NuGet, npm and git into Claude Code, Cursor, Codex and more
+
+<img src="icons/dotnet-sort-refs.png" alt="" width="20" height="20" align="absmiddle"> [**.NET Sort Refs**](https://github.com/mysticmind/dotnet-sort-refs) <img src="https://img.shields.io/nuget/dt/dotnet-sort-refs?label=downloads&amp;color=0d9488" alt="dotnet-sort-refs downloads" align="absmiddle"><br>.NET tool that sorts package references in your projects
+
 
 ### Also building
 
-[**Tayra**](https://tayra.dev): field-level encryption and crypto-shredding for .NET, with declarative PII protection and integrations for PostgreSQL, HashiCorp Vault, Azure Key Vault and AWS KMS.
+<img src="icons/tayra.png" alt="" width="20" height="20" align="absmiddle"> [**Tayra**](https://tayra.dev): field-level encryption and crypto-shredding for .NET, with declarative PII protection and integrations for PostgreSQL, HashiCorp Vault, Azure Key Vault and AWS KMS.
 
 ### Latest writing
 
@@ -41,6 +48,11 @@ Questions about Marten? I'm around on the Critter Stack [Discord](https://discor
 - [ReverseMarkdown passes 7.5M downloads; 6.3.0 halves memory on real-world pages](https://mysticmind.dev/reversemarkdown-75m-downloads-630-halves-memory/)
 - [mise and Infisical for .NET: One file for tools, zero files for secrets](https://mysticmind.dev/mise-and-infisical-for-dotnet/)
 - [Search in Polecat, Part 1: Full text search on an index it owns](https://mysticmind.dev/polecat-search-part-1-full-text-search/)
+- [Search in Polecat, Part 2: Vector search on a computed VECTOR column](https://mysticmind.dev/polecat-search-part-2-vector-search/)
+- [Search in Polecat, Part 3: Hybrid search and reciprocal rank fusion](https://mysticmind.dev/polecat-search-part-3-hybrid-search/)
+- [Fisher on SQLite, Part 3: Backing it up to S3](https://mysticmind.dev/fisher-on-sqlite-part-3-backing-up-to-s3/)
+- [Fisher on SQLite, Part 2: The event store](https://mysticmind.dev/fisher-on-sqlite-part-2-the-event-store/)
+- [Fisher on SQLite, Part 1: The document store](https://mysticmind.dev/fisher-on-sqlite-part-1-the-document-store/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [mysticmind.dev](https://mysticmind.dev) · [RSS](https://mysticmind.dev/rss.xml)
