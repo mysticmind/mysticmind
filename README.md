@@ -59,6 +59,7 @@ Questions about Marten? I'm around on the Critter Stack [Discord](https://discor
 **Latest:**
 
 <!-- BLOG-POST-LIST:START -->
+- [pgembed: one native executable, shipped on NuGet and npm](https://mysticmind.dev/pgembed-one-native-executable-on-nuget-and-npm/)
 - [ReverseMarkdown.Readability: extract a web page&#39;s main content as Markdown in .NET](https://mysticmind.dev/reversemarkdown-readability-main-content-extraction/)
 - [pgembed: any Postgres version, side by side, no Docker](https://mysticmind.dev/pgembed-any-postgres-version-side-by-side/)
 - [AgentSkills CLI 1.1: skills from NuGet, npm and git, how it compares with dotnet-package-skills, and what&#39;s next](https://mysticmind.dev/agentskills-cli-1-1-and-dotnet-package-skills/)
@@ -68,7 +69,6 @@ Questions about Marten? I'm around on the Critter Stack [Discord](https://discor
 - [Search in Polecat, Part 2: Vector search on a computed VECTOR column](https://mysticmind.dev/polecat-search-part-2-vector-search/)
 - [Search in Polecat, Part 3: Hybrid search and reciprocal rank fusion](https://mysticmind.dev/polecat-search-part-3-hybrid-search/)
 - [Fisher on SQLite, Part 3: Backing it up to S3](https://mysticmind.dev/fisher-on-sqlite-part-3-backing-up-to-s3/)
-- [Fisher on SQLite, Part 2: The event store](https://mysticmind.dev/fisher-on-sqlite-part-2-the-event-store/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [mysticmind.dev](https://mysticmind.dev) · [RSS](https://mysticmind.dev/rss.xml)
